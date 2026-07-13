@@ -1,6 +1,6 @@
-# Reply Fraud Detection System
+# Fraud Detection System
 
-A multi-agent fraud detection framework developed for the Reply / ReplyMirror Challenge. The system combines machine learning, rule-based analysis, and large language model (LLM) capabilities to identify potentially fraudulent financial transactions.
+A multi-agent fraud detection framework developed for the ReplyMirror Challenge. The system combines machine learning, rule-based analysis, and large language model (LLM) capabilities to identify potentially fraudulent financial transactions.
 
 > **Dataset:** The data used by this project is hosted on Hugging Face and is not included in this repository.
 > Download it here: [honi05/FraudDetector](https://huggingface.co/datasets/honi05/FraudDetector)
